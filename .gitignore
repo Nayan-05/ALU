@@ -1,0 +1,12 @@
+.sim/
+.cache/
+.hw/
+.ip_user_files/
+.xpr
+.gen/
+xsim.dir/
+*.log
+*.jou
+ALU.runs/
+ALU.sim/
+ALU.srcs/
